@@ -16,6 +16,8 @@ import openpyxl
 from docx import Document # Use Word files
 
 # ------------------ CONFIGURATION ------------------
+
+# Use your own Prompt_Keywords and create a personalised keyword bank for each project. 
 PROMPT_KEYWORDS = [
     "ignore previous instructions",
     "you are now",
